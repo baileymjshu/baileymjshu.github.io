@@ -109,6 +109,7 @@
         <figure id="Location6"></figure>
     </section class="challenge">
 </section>
+</section>
 
 <section>
     <section class="challenge">
@@ -251,6 +252,40 @@
 </section>
 </section>
 
+<section>
+    <section class="challenge">
+        <div class="challenge_num" aria-hidden="true">08</div>
+        <div class="challenge_body">
+            <h1>CC8. Big Data</h1>
+            <p>
+                Using AutoCPI's 15,953 sit-down fish & chips prices, I removed implausible prices and collapsed the data. In the first chart, I organized the data by year into percentiles. The second chart is organized by average price in ITL1 regions.
+            </p>
+            <p>
+                The median price of sit-down fish and chips rose from £11 in 2019 to £15.95 in 2021. London has the most expensive sit-down fish and chips, with an average £18.
+            </p>
+        <div class="chart-description"></div>
+            <h3>UK Fish & Chips Price Range</h3>
+        </div>
+        <figure id = "Location15"></figure>
+
+        <div class="chart-description">
+            <h3>UK Fish & Chips Average Price by Region</h3>
+        </div>
+        <figure id = "Location16"> </figure>
+    </section>
+    </section>
+
+<section>
+    <section class="challenge">
+        <div class="challenge_num" aria-hidden="true">09</div>
+        <div class="challenge_body">
+            <h1>CC9. </h1>
+
+
+    </div>
+    </section>
+</section>
+
     <script>
 
         let chart1 = "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine3.json"; 
@@ -307,6 +342,14 @@
         let chart14 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/walesfire_rates.json"
 
         vegaEmbed('#Location14', chart14)
+
+        let chart15 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/fish_chips_price_range.json"
+
+        vegaEmbed('#Location15', chart15)
+
+        let chart16 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/fish_chips_by_region.json"
+
+        vegaEmbed('#Location16', chart16)
 
     </script>
 
