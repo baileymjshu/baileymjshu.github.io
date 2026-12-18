@@ -1,0 +1,42 @@
+Name,IMO,IRCS,MMSI,has_id,Flag,VesselType,GearType,VesselStatus,CurrentlyListed,listing_date,listing_year,first_rfmo,date_precision,first_is_copy,n_rfmos
+ABISHAK PUTHA 3,,,417000878,True,,,,,True,2020-08-14,2020,SIOFA,day,False,7
+AN TON,8907888,D6A3582,620999583,True,Comoros,"Cargo vessel, Fish carrier, Unknown",Unknown,Broken Up,True,2023-07-26,2023,NPFC,day,False,4
+BLAGODATNY,7645237,,272545000,True,Ukraine,Fishing Vessel,Trawl unspecified,In Service/commission,False,2018-01-01,2018,GFCM,year,False,4
+CAPTAIN NAS 2,8318570,D6A2026,620026000,True,Comoros,Fishing Vessel,,In Service/commission,False,2018-06-01,2018,SIOFA,month,False,1
+CHOTCHAINAVEE 35,,,567000035,True,,"Fishing Vessel, Trawler",Trawls,,True,2019-06-01,2019,ICCAT,day,True,7
+DIEGO STAR 3,8001608,D6A2132,,True,Comoros,Fishing Vessel,Longline,"Total Loss, Sunk",False,2018-06-01,2018,SIOFA,month,False,1
+EL SHADDAI,8025082,ZR6358,601126800,True,South Africa,Fishing Vessel,Demersal longline,In Service/commission,False,2020-07-08,2020,SIOFA,day,False,9
+FB KUDA LAUT 03,,DUM-4015,,True,Philippines,"Support vessel, Fishing Vessel",,,True,2024-02-01,2024,WCPFC,day,False,7
+HALELUYA,,HJLX,,True,Colombia,Fishing Vessel,Longline,,False,2021-02-17,2021,ICCAT,day,False,7
+HALIFAX,8529533,V5IW,659363000,True,Namibia,Fishing Vessel,"Longline, Handline, Pole and line",In Service/Commission,False,2020-01-01,2020,SIOFA,year,True,7
+HAMBAN TOTA EXPRESS,8450835,4SF5385,417105347,True,Sri Lanka,Fishing Vessel,"Gillnets, Unknown, Longline, Driftnets",In Service/Commission,True,2024-05-23,2024,IOTC,day,False,6
+HAN,8214645,V4BK5,,True,St. Kitts and Nevis,"Reefer, Fish carrier, Cargo vessel",Unknown,Broken Up,True,2022-09-16,2022,NEAFC,day,True,5
+HE LI 1 HAO,8524492,,677051100,True,,"Fishing Vessel, Unknown",,In Service/Commission,True,2023-05-10,2023,IOTC,day,False,6
+ISRAR 1,8004076,,,True,Unknown,Fishing Vessel,Longline,Broken Up,True,2021-11-23,2021,ICCAT,day,False,6
+ISRAR 2,8568694,,,True,Unknown,Fishing Vessel,Longline,In Service/Commission,True,2021-11-23,2021,ICCAT,day,False,6
+ISRAR 3,8568682,,,True,Unknown,Fishing Vessel,Longline,In Service/Commission,True,2021-11-23,2021,ICCAT,day,False,6
+KIKI,7929176,C5J130,,True,,Fishing Vessel,Longline,In Service/commission,True,2022-09-05,2022,ICCAT,day,False,6
+"LAKPRIYA 14, IMULA0730KLT",,4SF4482,,True,Sri Lanka,Fishing Vessel,,,False,2021-06-09,2021,IOTC,day,False,7
+"LU RONG SHUI 158, 鲁荣水158",9025663,BBFB8,412688540,True,China,"Live fish carrier, Reefer",,In Service/commission,True,2019-01-01,2019,NPFC,year,False,5
+LU RONG YU 612,,,412328746,True,China,,,,True,2018-11-17,2018,NPFC,day,False,5
+"LU RONG YUAN YU 103, LURONGYUANYU103",,,412328751,True,China,"Unknown, Fishing Vessel",Trawl unspecified,,True,2018-01-01,2018,NPFC,month,False,4
+LU RONG YUAN YU 787,,,413800814,True,China,Fishing Vessel,,,True,2018-11-17,2018,NPFC,day,False,5
+"LU RONG YUAN YU 810, LURONGYUANYU810",8798093,BBCI1,412333743,True,China,"Fishing Vessel, Unknown","Trawl unspecified, Purse seine",In Service/Commission,True,2018-01-01,2018,NPFC,month,False,3
+LU RONG YUAN YU 811,8524973,BBDP2,412328752,True,China,Fishing Vessel,"Trawl unspecified, Purse seine",In Service/Commission,True,2018-01-01,2018,NPFC,month,False,4
+LU RONG YUAN YU 813,8798134,BBDK5,412328749,True,China,"Unknown, Fishing Vessel","Trawl unspecified, Purse seine",,True,2018-01-01,2018,NPFC,month,False,5
+LU RONG YUAN YU 815,8799932,BBFB6,412328748,True,China,"Fishing Vessel, Unknown","Purse seine, Trawl unspecified",In Service/Commission,True,2018-01-01,2018,NPFC,month,False,5
+LU RONG YUAN YU 817,8798304,BBGB3,412333749,True,China,Fishing Vessel,"Trawl unspecified, Purse seine",,True,2018-01-01,2018,NPFC,month,False,5
+LU RONG YUAN YU YUN 958,,,412452812,True,China,Fish carrier,,,True,2018-11-17,2018,NPFC,day,False,5
+LUCAS,9038402,C5J128,629009114,True,,"Fishing Vessel, Reefer","Longline, Troll line",In Service/commission,True,2022-05-28,2022,ICCAT,day,False,7
+NIKA,8808654,,,True,,"Fishing Vessel, Reefer",,,True,2020-10-30,2020,CCAMLR,day,False,9
+OCEAN STAR NO. 2,8665193,,,True,Unknown,Fishing Vessel,Longline,In Service/Commission,True,2020-01-01,2020,ICCAT,year,False,7
+PROGRESO,,TJMC30,,True,,"Fishing Vessel, Stern Trawler","Unknown, Trawl unspecified",,True,2018-05-01,2018,IOTC,month,False,7
+QIAN YUAN,8819691,H3YK,371031000,True,,"Reefer, Fishing Vessel, Fish carrier","Longline, Unknown",In Service/commission,True,2022-06-23,2022,NEAFC,day,True,5
+RIWA,9017666,5VIR8,671384100,True,,"Products Tanker, Chemical Tanker",,In Service/commission,True,2023-07-26,2023,NPFC,day,False,5
+SEA VIEW,8692342,,,True,,Fishing Vessel,Unknown,In Service/Commission,True,2018-05-01,2018,IOTC,month,False,7
+SEA WIND,8692354,,,True,,"Unknown, Fishing Vessel","Unknown, Trawls",In Service/Commission,True,2018-05-01,2018,IOTC,month,False,7
+SUBA PATHUM 03,8444264,4SF5790,417089234,True,Sri Lanka,Fishing Vessel,"Gillnets, Longline",In Service/Commission,True,2025-04-01,2025,ICCAT,day,True,5
+UTHAIWAN,7637527,JVJT7,613003596,True,Mongolia,Reefer,,Broken Up,False,2018-05-01,2018,IOTC,month,False,3
+YUANDA 6,,,412356488,True,China,Fishing Vessel,,,True,2019-01-01,2019,NPFC,year,False,5
+YUANDA 8,,,412365486,True,China,Fishing Vessel,,,True,2019-01-01,2019,NPFC,year,False,5
+ZHEXIANG YU 23029,,,412123526,True,China,Fishing Vessel,,,True,2019-01-01,2019,NPFC,year,False,5
