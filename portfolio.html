@@ -263,7 +263,8 @@
             <p>
                 The median price of sit-down fish and chips rose from £11 in 2019 to £15.95 in 2021. London has the most expensive sit-down fish and chips, with an average £18.
             </p>
-        <div class="chart-description"></div>
+            <p><a href="https://colab.research.google.com/drive/1ZXr5HM1o4LuBZlk8zuONBC8MySoxrNZ5?usp=sharing">Colab Notebook</a></p>
+        <div class="chart-description">
             <h3>UK Fish & Chips Price Range</h3>
         </div>
         <figure id = "Location15"></figure>
@@ -271,7 +272,7 @@
         <div class="chart-description">
             <h3>UK Fish & Chips Average Price by Region</h3>
         </div>
-        <figure id = "Location16"> </figure>
+        <figure id = "Location16"></figure>
     </section>
     </section>
 
@@ -279,8 +280,29 @@
     <section class="challenge">
         <div class="challenge_num" aria-hidden="true">09</div>
         <div class="challenge_body">
-            <h1>CC9. </h1>
+            <h1>CC9. Interactive Charts</h1>
+        
+        <div class="chart-description">
+            <h3>Blacklisted Vessels by RFMO</h3>
+        <p>
+            This interactive chart is built from Global Fishing Watch's API. It shows when a vessel was first blacklisted and which Regional Fisheries Management Organization (RFMO) listed it.
+        </p>
+        </div>
+        <figure id = "Location17"></figure>
 
+        <div class="challenge_body">
+            <h3>Blacklisted Vessels by Flag</h3>
+            <p>
+                Built from Global Fishing Watch, this chart disaggregates blacklisted vessels by the flag they sail under and gives a dropdown to show which RFMO tagged the vessel.
+            </p>
+        </div>
+        <figure id = "Location18"></figure>
+
+        <div class="challenge__body">
+            <p>
+                View the <a href = "https://drive.google.com/drive/folders/1MJS7G8d59VsgsOQ_QMbBDsf-qfqLdQLx?usp=drive_link">Colab Notebook</a>
+            </p>
+        </div>
 
     </div>
     </section>
@@ -350,6 +372,14 @@
         let chart16 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/fish_chips_by_region.json"
 
         vegaEmbed('#Location16', chart16)
+
+        let chart17 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/iuu-project/rfmo_blacklisted.json"
+
+        vegaEmbed('#Location17', chart17)
+
+        let chart18 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/iuu-project/flags_blacklisted.json"
+
+        vegaEmbed('#Location18', chart18)
 
     </script>
 
