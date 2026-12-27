@@ -281,26 +281,26 @@
         <div class="challenge_num" aria-hidden="true">09</div>
         <div class="challenge_body">
             <h1>CC9. Interactive Charts</h1>
-        
+          
         <div class="chart-description">
             <h3>Blacklisted Vessels by RFMO</h3>
         <p>
-            This interactive chart is built from Global Fishing Watch's API. It shows when a vessel was first blacklisted and which Regional Fisheries Management Organization (RFMO) listed it.
+            This interactive chart is built from Trygg Mat Tracking. It shows when a vessel was first blacklisted and which Regional Fisheries Management Organization (RFMO) listed it.
         </p>
         </div>
         <figure id = "Location17"></figure>
 
-        <div class="challenge_body">
+        <div class="chart-description">
             <h3>Blacklisted Vessels by Flag</h3>
             <p>
-                Built from Global Fishing Watch, this chart disaggregates blacklisted vessels by the flag they sail under and gives a dropdown to show which RFMO tagged the vessel.
+                Built from Trygg Mat Tracking, this chart disaggregates blacklisted vessels by the flag they sail under and gives a dropdown to show which RFMO tagged the vessel.
             </p>
         </div>
         <figure id = "Location18"></figure>
 
         <div class="challenge__body">
             <p>
-                View the <a href = "https://drive.google.com/drive/folders/1MJS7G8d59VsgsOQ_QMbBDsf-qfqLdQLx?usp=drive_link">Colab Notebook</a>
+                View the <a href = "https://drive.google.com/drive/folders/1K_CQuEJ74v0vsJCBUzO-FakBCaY9S5Wx?usp=sharing">Colab Notebook</a>
             </p>
         </div>
 
@@ -308,78 +308,125 @@
     </section>
 </section>
 
+<section>
+    <section class="challenge">
+        <div class="challenge__num" aria-hidden="true">10</div>
+        <div class="challenge_body">
+            <h1>CC10. Advanced Analysis and Machine Learning</h1>
+
+    <div class="chart-description">
+            <h3>Advanced Analysis</h3>
+            <p>
+                The chart shows blacklisted vessels by the flag they are listed under, with bubble size as the number of vessels. There are 187 vessels with an unknown flag and 11 whose countries are not in the map file. Note that India, China, and Belize are the most common known flags a vessel that is blacklisted sails under.
+            </p>
+    </div>
+    <figure id = "Location19"></figure>
+
+    <div class="chart-description">
+            <h3>Machine Learning</h3>
+            <p>
+                Hypothesis: Older listings are more likely to have an unknown flag because of less technological tracking capabilities.
+            </p>
+            <p>
+                The tree splits listing year between 2017 and 2018. After the split, there are more known than unknown flags compared to before (earlier: 60%, later: 23%).
+            </p>
+    </div>
+    <figure id = "Location20"></figure>
+
+    <div class="challenge__body">
+            <p>
+                View the <a href = "https://drive.google.com/drive/folders/1xIVX-NhCWHCmoyJRcYlBNM4BMQKT28hr?usp=sharing">Colab Notebook</a>
+            </p>
+        </div>
+
+    </div>
+    </section>
+    </section>
+
+
+</section>
+
     <script>
+        let siteFont = { config: { font: "'Helvetica Neue', Helvetica, Arial, sans-serif" } }
 
         let chart1 = "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine3.json"; 
 
-        vegaEmbed('#Location1', chart1)
+        vegaEmbed('#Location1', chart1, siteFont)
 
         let chart2 = "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine10.json";
 
-        vegaEmbed('#Location2', chart2)
+        vegaEmbed('#Location2', chart2, siteFont)
 
         let chart3 = "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartBar4.json"
-        vegaEmbed('#Location3', chart3)
+        vegaEmbed('#Location3', chart3, siteFont)
 
         let chart4 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/ruralvisualization.vl.json"
 
-        vegaEmbed('#Location4', chart4)
+        vegaEmbed('#Location4', chart4, siteFont)
 
         let chart5 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/burnvisualization.vl.json"
 
-        vegaEmbed('#Location5', chart5)
+        vegaEmbed('#Location5', chart5, siteFont)
 
         let chart6 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/islingtonrentchange.vl.json"
 
-        vegaEmbed('#Location6', chart6)
+        vegaEmbed('#Location6', chart6, siteFont)
 
         let chart7 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/wolfvisualization.vl.json"
 
-        vegaEmbed('#Location7', chart7)
+        vegaEmbed('#Location7', chart7, siteFont)
 
         let chart8 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/wolfbudgetvisualization.vl.json"
 
-        vegaEmbed('#Location8', chart8)
+        vegaEmbed('#Location8', chart8, siteFont)
 
         let chart9 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/USCNLvisualization.vl.json"
 
-        vegaEmbed('#Location9', chart9)
+        vegaEmbed('#Location9', chart9, siteFont)
 
         let chart10 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/improvedUSCNLvisualization.vl.json"
 
-        vegaEmbed('#Location10', chart10)
+        vegaEmbed('#Location10', chart10, siteFont)
 
         let chart11 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/protected_landvisualization.vl.json"
 
-        vegaEmbed('#Location11', chart11)
+        vegaEmbed('#Location11', chart11, siteFont)
 
         let chart12 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/annual_leave_visualization.vl.json"
 
-        vegaEmbed('#Location12', chart12)
+        vegaEmbed('#Location12', chart12, siteFont)
 
         let chart13 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/walesfire_point.json"
 
-        vegaEmbed('#Location13', chart13)
+        vegaEmbed('#Location13', chart13, siteFont)
 
         let chart14 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/walesfire_rates.json"
 
-        vegaEmbed('#Location14', chart14)
+        vegaEmbed('#Location14', chart14, siteFont)
 
         let chart15 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/fish_chips_price_range.json"
 
-        vegaEmbed('#Location15', chart15)
+        vegaEmbed('#Location15', chart15, siteFont)
 
         let chart16 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/fish_chips_by_region.json"
 
-        vegaEmbed('#Location16', chart16)
+        vegaEmbed('#Location16', chart16, siteFont)
 
         let chart17 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/iuu-project/rfmo_blacklisted.json"
 
-        vegaEmbed('#Location17', chart17)
+        vegaEmbed('#Location17', chart17, siteFont)
 
         let chart18 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/iuu-project/flags_blacklisted.json"
 
-        vegaEmbed('#Location18', chart18)
+        vegaEmbed('#Location18', chart18, siteFont)
+
+        let chart19 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/iuu-project/flag_bubble_map.json"
+
+        vegaEmbed('#Location19', chart19, siteFont)
+
+        let chart20 = "https://raw.githubusercontent.com/baileymjshu/baileymjshu.github.io/refs/heads/main/iuu-project/iuu_ML_decisiontree.json"
+
+        vegaEmbed('#Location20', chart20, siteFont)
 
     </script>
 
