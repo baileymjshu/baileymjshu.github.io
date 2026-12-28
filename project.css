@@ -10,7 +10,8 @@ h2 { margin: 0 0 16px; font-size: 1.7rem; line-height: 1.2; }
     padding-right: max(20px, calc((100% - 1120px) / 2));
 }
 .hero { background: var(--navy); color: white; padding-top: 72px; padding-bottom: 56px; }
-.hero h1 { max-width: 20ch; margin: 0 0 20px; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.08; }
+.hero h1 { max-width: 24ch; margin: 0 0 16px; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.1; }
+.hero .question { max-width: 50ch; margin: 0; font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.45; }
 .hero p { max-width: 60ch; margin: 0 0 12px; }
 .hero a { color: white; }
 .project-nav { position: sticky; top: 0; z-index: 10000; display: flex; flex-wrap: wrap; gap: 4px 28px; padding-top: 12px; padding-bottom: 12px; background: var(--pale); }
@@ -27,3 +28,5 @@ section p { max-width: 65ch; }
 
 .notes { margin-top: 24px; padding-left: 16px; border-left: 4px solid var(--orange); font-size: 16px; }
 .notes summary { cursor: pointer; font-weight: 600; }
+
+.chart-tip { margin: 12px 0 0; font-size: 15px; color: #52606D; }

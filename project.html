@@ -4,7 +4,7 @@
 
 <head>    
     
-    <title>IUU Fishing</title> 
+    <title>Beyond the Blacklist: Outcomes for IUU Vessels</title> 
 
     <link rel="icon" type="image/png" href="favicon.png">
     
@@ -28,39 +28,137 @@
 
 <body class="project">
 <header class="hero">
-    <h1 class="big">[Your question]</h1>
+    <h1>Beyond the Blacklist: Outcomes for IUU Vessels</h1>
+    <p class="question">What happens to vessels with known and unknown flags after they are blacklisted by an RFMO?</p>
 </header>
 <nav class="project-nav">
     <a href="#aims">Aims</a>
     <a href="#data">Data</a>
+    <a href="#finding1">Findings</a>
+    <a href="#tools">Tools</a>
+    <a href="#conclusions">Conclusions</a>
 </nav>
 
+<main>
+
+<section id="aims">
+    <h2>Aims</h2>
+    <p>[Your text]</p>
+</section>
+
+<section id="data">
+    <h2>Data</h2>
+    <p>[Your text]</p>
+</section>
 
 <section class="finding" id="finding1">
     <div>
         <h2>[Your finding]</h2>
         <p>[Your explanation]</p>
-        <!-- your <details class="notes"> box goes here -->
+       <details class="notes">
+            <summary>Data and replication notes</summary>
+            <p>[Source, cleaning steps, notebook link]</p>
+</details>
     </div>
     <div class="chart-scroll">
         <figure id="chart0"></figure>
+        <p class="chart-tip">Click an RFMO in the legend (shift-click for more).</p>
     </div>
 </section>
 
+<section class="finding" id="finding2">
+    <div>
+        <h2>[Your finding]</h2>
+        <p>[Your explanation]</p>
+       <details class="notes">
+            <summary>Data and replication notes</summary>
+            <p>[Source, cleaning steps, notebook link]</p>
+</details>
+    </div>
+    <div class="chart-scroll">
+        <figure id="chart1"></figure>
+        <p class="chart-tip">Vessels first listed 2002-2026. Choose an RFMO from the dropdown below the chart.</p>
+    </div>
+</section>
 
+<section class="finding" id="finding3">
+    <div>
+        <h2>[Your finding]</h2>
+        <p>[Your explanation]</p>
+       <details class="notes">
+            <summary>Data and replication notes</summary>
+            <p>[Source, cleaning steps, notebook link]</p>
+</details>
+    </div>
+    <div class="chart-scroll">
+        <figure id="chart2"></figure>
+        <p class="chart-tip">Move the slider to see which vessels were still tracked. Click the legend to pick a group.</p>
+    </div>
+</section>
+
+<section class="finding" id="finding4">
+    <div>
+        <h2>[Your finding]</h2>
+        <p>[Your explanation]</p>
+       <details class="notes">
+            <summary>Data and replication notes</summary>
+            <p>[Source, cleaning steps, notebook link]</p>
+</details>
+    </div>
+    <div class="chart-scroll">
+        <figure id="chart3"></figure>
+         <p class="chart-tip">Dashed line: Decision tree's split. Tree predicts unknown flags to left and known to right.</p>
+    </div>
+</section>
+
+<section class="finding" id="finding5">
+    <div>
+        <h2>[Your finding]</h2>
+        <p>[Your explanation]</p>
+       <details class="notes">
+            <summary>Data and replication notes</summary>
+            <p>[Source, cleaning steps, notebook link]</p>
+</details>
+    </div>
+    <div class="chart-scroll">
+        <figure id="chart4"></figure>
+        <p class="chart-tip">Cap</p>
+    </div>
+</section>
+
+<section id="tools">
+    <h2>Tools</h2>
+    <p>[Your text]</p>
+</section>
+
+<section id="conclusions">
+    <h2>Conclusions</h2>
+    <p>[Your text]</p>
+</section>
+
+</main>
 <script>
-    let siteFont = { config: { font: "'Helvetica Neue', Helvetica, Arial, sans-serif" } }
+    let siteStyle = { config: {
+    font: "Archivo, Arial, sans-serif",
+    title: { anchor: "start", fontSize: 18, subtitleFontSize: 13, color: "#0B2A45", subtitleColor: "#52606D", offset: 16 },
+    axis: { labelFontSize: 13, titleFontSize: 13, gridColor: "#E3EAF0", domain: false, ticks: false, labelColor: "#52606D", titleColor: "#52606D" },
+    legend: { labelFontSize: 13 },
+    view: { stroke: null },
+    autosize: { type: "fit-x", contains: "padding", resize: true } } }
     let baseUrl = "iuu-project/"
     let chartFiles = [
         "rfmo_blacklisted_wide.json",
         "flags_blacklisted_wide.json",
-        "flag_bubble_map_wide.json",
+        "gfw_flag_map_wide.json",
         "iuu_ML_decisiontree_wide.json"
     ]
 
+    document.fonts.ready.then(() => {
     for (let i = 0; i < chartFiles.length; i++) {
-        vegaEmbed(`#chart${i}`, `${baseUrl}${chartFiles[i]}`, siteFont)
+        vegaEmbed(`#chart${i}`, `${baseUrl}${chartFiles[i]}`, siteStyle)
     }
+})
+    
 </script>
 </body>
 </html>
