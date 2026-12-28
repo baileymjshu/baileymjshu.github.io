@@ -44,14 +44,30 @@
 
 <section id="aims">
     <h2>Aims</h2>
-    <p>[Your text]</p>
+    <p><a href="https://www.fao.org/iuu-fishing/background/what-is-iuu-fishing/en/">IUU (illegal, unreported, and unregulated) fishing </a>takes advantage of weak fishery management, surveillance systems, and international maritime law. It damages marine ecosystems along with fish populations that societies survive on. <a href="https://www.fao.org/iuu-fishing/international-framework/regional-mechanisms/en/">Regional Fisheries Management Organizations (RFMOs)</a> are the main international enforcers against IUU since individual nations cannot police offenders alone. They oversee blacklisting vessels they deem to have participated in IUU practices. This project investigates whether, and when, each vessel was last tracked following their blacklisting.</p>
 </section>
 
 <section id="data">
     <h2>Data</h2>
-    <p>The Trygg Mat Tracking (TMT) list is compiled by a Norway-based nonprofit bringing together current and delisted illegal, unreported, and unregulated (IUU) fishing vessels from 13 Regional Fisheries Management Organizations (RFMOs). It has 371 vessels as of December 4, 2026. TMT records 187 vessels with an unknown flag.</p>
+    <p>The Trygg Mat Tracking (TMT) list is compiled by a Norway-based nonprofit bringing together current and delisted illegal, unreported, and unregulated (IUU) fishing vessels from 13 RFMOs. It has 371 vessels as of December 4, 2026. TMT records 187 vessels with an unknown flag.</p>
     <p>Global Fishing Watch's (GFW) API adds flags on record and when each vessel was last tracked. To connect the TMT list to GFW's records, the International Maritime Organization (IMO) number is needed to identify the same ship on both. The number stays attached to the ship even if the owner changes its name or flag. This gave 75 vessels whose IMO number was recorded for both organizations. This means the results cannot tell us what happened to vessels that could not be matched. 31% of unknown-flag vessels found may simply be easier to trace.</p>
     <p>Powered by <a href="https://globalfishingwatch.org">Global Fishing Watch</a>.</p>
+    <details class="notes">
+    <summary>RFMO Key</summary>
+    <ul>
+        <li>CCAMLR: Commission for the Conservation of Antarctic Marine Living Resources</li>
+        <li>IATTC: Inter-American Tropical Tuna Commission</li>
+        <li>ICCAT: International Commission for the Conservation of Atlantic Tunas</li>
+        <li>IOTC: International Ocean Tuna Commission</li>
+        <li>NEAFC: North East Atlantic Fisheries Commission</li>
+        <li>NPFC: North Pacific Fisheries Commission</li>
+        <li>GFCM: General Fisheries Commission for the Mediterranean</li>
+        <li>SEAFO: South East Atlantic Fisheries Commission</li>
+        <li>SIOFA: Southern Indian Ocean Fisheries Agreement</li>
+        <li>SPRFMO: South Pacific Regional Fisheries Management Organization</li>
+        <li>WCPFC: Western and Central Pacific Fisheries Commission</li>
+    </ul>
+</details>
 </section>
 
 <section class="finding" id="finding1">
@@ -65,7 +81,7 @@
     </div>
     <div class="chart-scroll">
         <figure id="chart0"></figure>
-        <p class="chart-tip">Click an RFMO in the legend (shift-click for more).</p>
+        <p class="chart-tip">Click an RFMO in the legend (shift-click for more). Use the yearslider to see years more clearly.</p>
     </div>
 </section>
 
@@ -125,19 +141,34 @@
     </div>
     <div class="chart-scroll">
         <figure id="chart4"></figure>
-        <p class="chart-tip">Switches between all 75 vessels and those blacklisted earlier or later.</p>
-        <p class = "chart-tip">Hovering over a year shows how many vessels in each group were still being tracked.</p>
+        <p class="chart-tip">Switches between all 75 vessels and those blacklisted earlier or later. Hovering over a year shows how many vessels in each group were still being tracked.</p>
+    </div>
+</section>
+
+<section class="finding" id="finding6">
+    <div>
+        <h2>Recently blacklisted unknown-flag vessels disappear from tracking quickly</h2>
+        <p>Among the vessels blacklisted since 2012 that could be followed for five years, none of the 10 with unknown flags remained tracked, whereas 8 of the 13 with known flags were still tracked. For example, the three ISRAR vessels were all blacklisted with in 2021, and disappeared from tracking in 2022. The LUCAS and RIWA, that are still being tracked in 2026, but they are exceptions.</p>
+       <details class="notes">
+            <summary>Data and replication notes</summary>
+            <p>[Source, cleaning steps, notebook link]</p>
+</details>
+    </div>
+    <div class="chart-scroll">
+        <figure id="chart5"></figure>
+        <p class="chart-tip">Use the menu to switch between vessels with known and unknown flags. Hover over a vessel to see more info.</p>
     </div>
 </section>
 
 <section id="tools">
     <h2>Tools</h2>
-    <p>[Your text]</p>
+    <p>I executed the listed tools in Colab using Python. Following the GFW Python guide, I used the GFW API for flags and data tracking. Pandas cleaned and matched the TMT and GFW lists. Scikit-learn built the decision tree, and Altair generated the charts. Claude (Opus 5.6) assisted with debugging, cleaning data, design, and unfamiliar code for charts along with feedback on charts and coherence of the project.</p>
+    <p>The biggest challenge was matching because vessel names and flags change. My solution was to use IMO numbers since they are more consistent, but then only 168 out of 371 vessels had one. Instead of having a larger sample, I searched only 168 matches because I would rather have more reliable data. This work can be repeated using my <a href="https://drive.google.com/drive/folders/1MJS7G8d59VsgsOQ_QMbBDsf-qfqLdQLx?usp=sharing">Colab Notebook</a> and <a href="https://github.com/baileymjshu/baileymjshu.github.io/tree/main/iuu-project">data files</a>.</p>
 </section>
 
 <section id="conclusions">
     <h2>Conclusions</h2>
-    <p>[Your text]</p>
+    <p>The data and charts suggest that vessels with unknown flags are more likely to disappear from tracking altogether. When unknown-flag vessels remain untracked, preventing IUU fishing becomes more difficult. A limitation of this project was that only 75 out of 371 vessels could be analyzed, and a vessel's disappearance from tracking does not necessarily indicate decommissioning or a shift to legal fishing. The visuals point toward further research on the recurrence of blacklisted vessels under a new name or flag and potential measures to enhance tracking for blacklisted vessels with unknown flags.</p>
 </section>
 
 </main>
@@ -155,7 +186,8 @@
         "flags_blacklisted_wide.json",
         "gfw_flag_map_wide.json",
         "iuu_ML_decisiontree_wide.json",
-        "gfw_line_wide.json"
+        "gfw_line_wide.json",
+        "gfw_timeline_wide.json"
     ]
 
     document.fonts.ready.then(() => {
