@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html> 
+
+<head>    
+    
+    <title>IUU Fishing</title> 
+
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+    <style>
+        #chartGrid {
+            display: flex;
+        }
+        
+    </style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="project.css">
+
+</head>
+
+<body class="project">
+<header class="hero">
+    <h1 class="big">[Your question]</h1>
+</header>
+<nav class="project-nav">
+    <a href="#aims">Aims</a>
+    <a href="#data">Data</a>
+</nav>
+
+
+<section class="finding" id="finding1">
+    <div>
+        <h2>[Your finding]</h2>
+        <p>[Your explanation]</p>
+        <!-- your <details class="notes"> box goes here -->
+    </div>
+    <div class="chart-scroll">
+        <figure id="chart0"></figure>
+    </div>
+</section>
+
+
+<script>
+    let siteFont = { config: { font: "'Helvetica Neue', Helvetica, Arial, sans-serif" } }
+    let baseUrl = "iuu-project/"
+    let chartFiles = [
+        "rfmo_blacklisted_wide.json",
+        "flags_blacklisted_wide.json",
+        "flag_bubble_map_wide.json",
+        "iuu_ML_decisiontree_wide.json"
+    ]
+
+    for (let i = 0; i < chartFiles.length; i++) {
+        vegaEmbed(`#chart${i}`, `${baseUrl}${chartFiles[i]}`, siteFont)
+    }
+</script>
+</body>
+</html>

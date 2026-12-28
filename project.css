@@ -1,0 +1,29 @@
+:root { --navy: #0B2A45; --blue: #0058AB; --orange: #D55E00; --pale: #EAF1F7; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: 'Archivo', Arial, sans-serif; font-size: 18px; line-height: 1.6; color: var(--navy); background: white; }
+a { color: var(--blue); }
+h2 { margin: 0 0 16px; font-size: 1.7rem; line-height: 1.2; }
+
+/* Finding boxes */
+.hero, .project-nav, main {
+    padding-left: max(20px, calc((100% - 1120px) / 2));
+    padding-right: max(20px, calc((100% - 1120px) / 2));
+}
+.hero { background: var(--navy); color: white; padding-top: 72px; padding-bottom: 56px; }
+.hero h1 { max-width: 20ch; margin: 0 0 20px; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.08; }
+.hero p { max-width: 60ch; margin: 0 0 12px; }
+.hero a { color: white; }
+.project-nav { position: sticky; top: 0; z-index: 10000; display: flex; flex-wrap: wrap; gap: 4px 28px; padding-top: 12px; padding-bottom: 12px; background: var(--pale); }
+.project-nav a { font-size: 16px; font-weight: 600; text-decoration: none; }
+
+section { padding: 56px 0; border-bottom: 1px solid #CBD8E3; scroll-margin-top: 50px; }
+section p { max-width: 65ch; }
+.finding { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 48px; }
+.chart-scroll { overflow-x: auto; }
+.chart-scroll figure { display: block; min-width: 600px; margin: 0; }
+@media (max-width: 900px) {
+    .finding { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+
+.notes { margin-top: 24px; padding-left: 16px; border-left: 4px solid var(--orange); font-size: 16px; }
+.notes summary { cursor: pointer; font-weight: 600; }
