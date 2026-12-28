@@ -4,7 +4,7 @@ body {
   color: #333;
   line-height: 1.6;
   /* we want a white page, that's centered and not too wide */
-  background-color: #DFE7F6;
+  background-color: #EAF1F7;
   margin:0 auto;
   max-width: 800px;
   padding-top: 60px;
@@ -93,3 +93,7 @@ img {
 .card p  { margin: 0; color: #555; font-size: 0.95em; }
 
 @media (max-width: 600px) { .card-grid { grid-template-columns: 1fr; } }
+
+.site-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 28px; margin: 12px 0 24px; }
+.site-nav a { font-family: 'Archivo', Arial, sans-serif; font-size: 16px; font-weight: 600; color: #0058AB; text-decoration: none; }
+.site-nav a:hover { text-decoration: underline; }

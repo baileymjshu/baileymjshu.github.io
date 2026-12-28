@@ -32,6 +32,7 @@
     <p class="question">What happens to vessels with known and unknown flags after they are blacklisted by an RFMO?</p>
 </header>
 <nav class="project-nav">
+    <a href="index.html">Bailey Shuster</a>
     <a href="#aims">Aims</a>
     <a href="#data">Data</a>
     <a href="#finding1">Findings</a>
@@ -48,13 +49,15 @@
 
 <section id="data">
     <h2>Data</h2>
-    <p>[Your text]</p>
+    <p>The Trygg Mat Tracking (TMT) list is compiled by a Norway-based nonprofit bringing together current and delisted illegal, unreported, and unregulated (IUU) fishing vessels from 13 Regional Fisheries Management Organizations (RFMOs). It has 371 vessels as of December 4, 2026. TMT records 187 vessels with an unknown flag.</p>
+    <p>Global Fishing Watch's (GFW) API adds flags on record and when each vessel was last tracked. To connect the TMT list to GFW's records, the International Maritime Organization (IMO) number is needed to identify the same ship on both. The number stays attached to the ship even if the owner changes its name or flag. This gave 75 vessels whose IMO number was recorded for both organizations. This means the results cannot tell us what happened to vessels that could not be matched. 31% of unknown-flag vessels found may simply be easier to trace.</p>
+    <p>Powered by <a href="https://globalfishingwatch.org">Global Fishing Watch</a>.</p>
 </section>
 
 <section class="finding" id="finding1">
     <div>
-        <h2>[Your finding]</h2>
-        <p>[Your explanation]</p>
+        <h2>The majority of RFMO blacklistings after 2011 are by IOTC and NPFC</h2>
+        <p>Up to 2011, the IATTC listed the most vessels, mostly because of a spike in 2005. The IOTC and NPFC from 2012 had a 76% share in listings. This does not necessarily mean there was more illegal fishing, it could reflect organizational changes or technology improvement.</p>
        <details class="notes">
             <summary>Data and replication notes</summary>
             <p>[Source, cleaning steps, notebook link]</p>
@@ -68,8 +71,8 @@
 
 <section class="finding" id="finding2">
     <div>
-        <h2>[Your finding]</h2>
-        <p>[Your explanation]</p>
+        <h2>Unknown is most common flag among blacklisted vessels</h2>
+        <p>Half of the vessels, 187 of 371, have an unknown flag listed across all RFMOs. The exception where unknown is not the top flag is the NPFC, which lists China's flag for 26 vessels and 15 with unknown flags. According to the <a href="https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf">UN Convention on the Law of the Sea</a>, the vessel's flag country holds responsibility for it. The country that catches a vessel is not automatically responsible for it, but if the flag is unknown, it is unclear which country should act.</p>
        <details class="notes">
             <summary>Data and replication notes</summary>
             <p>[Source, cleaning steps, notebook link]</p>
@@ -83,8 +86,8 @@
 
 <section class="finding" id="finding3">
     <div>
-        <h2>[Your finding]</h2>
-        <p>[Your explanation]</p>
+        <h2>Some flags are listed in as unknown in TMT but not in GFW</h2>
+        <p>All 25 matched unknown-flag vessels have a flag in GFW. Interestingly, there are three vessels flagged to Mongolia and Bolivia that have been tracked, but neither country has a coastline. GFW’s flags may not be the vessels' current flags.</p>
        <details class="notes">
             <summary>Data and replication notes</summary>
             <p>[Source, cleaning steps, notebook link]</p>
@@ -98,8 +101,8 @@
 
 <section class="finding" id="finding4">
     <div>
-        <h2>[Your finding]</h2>
-        <p>[Your explanation]</p>
+        <h2>The share of vessels with unknown flags has decreased since 2018</h2>
+        <p>Up to 2017, 60% of newly listed vessels had unknown flags, but from 2018, only 23% have unknown flags. The decision-tree found the clearest split between 2017 and 2018. One explanation is record-keeping or tracking has improved. A second is TMT shows a vessel's current flag, so older vessels had more years to lose theirs. However, this chart cannot determine the reason for this.</p>
        <details class="notes">
             <summary>Data and replication notes</summary>
             <p>[Source, cleaning steps, notebook link]</p>
@@ -113,8 +116,8 @@
 
 <section class="finding" id="finding5">
     <div>
-        <h2>[Your finding]</h2>
-        <p>[Your explanation]</p>
+        <h2>Blacklisted vessels with known flags stay tracked longer than vessels with unknown flags</h2>
+        <p>In 2023, 78% of vessels with known flags were still being tracked while only 12% of vessels with unknown flags were. The gap remains for both older and newer listings. However, this chart cannot tell us whether vessels could have been scrapped, switched off their tracking, or changed their identity.</p>
        <details class="notes">
             <summary>Data and replication notes</summary>
             <p>[Source, cleaning steps, notebook link]</p>
@@ -122,7 +125,7 @@
     </div>
     <div class="chart-scroll">
         <figure id="chart4"></figure>
-        <p class="chart-tip">Menu: Switches between all 75 vessels and those blacklisted earlier or later.</p>
+        <p class="chart-tip">Switches between all 75 vessels and those blacklisted earlier or later.</p>
         <p class = "chart-tip">Hovering over a year shows how many vessels in each group were still being tracked.</p>
     </div>
 </section>
