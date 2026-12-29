@@ -44,7 +44,7 @@
 
 <section id="aims">
     <h2>Aims</h2>
-    <p><a href="https://www.fao.org/iuu-fishing/background/what-is-iuu-fishing/en/">IUU (illegal, unreported, and unregulated) fishing </a>takes advantage of weak fishery management, surveillance systems, and international maritime law. It damages marine ecosystems along with fish populations that societies survive on. <a href="https://www.fao.org/iuu-fishing/international-framework/regional-mechanisms/en/">Regional Fisheries Management Organizations (RFMOs)</a> are the main international enforcers against IUU since individual nations cannot police offenders alone. They oversee blacklisting vessels they deem to have participated in IUU practices. This project investigates whether, and when, each vessel was last tracked following their blacklisting.</p>
+    <p><a href="https://www.fao.org/iuu-fishing/background/what-is-iuu-fishing/en/">IUU (illegal, unreported, and unregulated) fishing </a>takes advantage of weak fishery management, surveillance systems, and international maritime law. It damages marine ecosystems along with fish populations that societies survive on. <a href="https://www.fao.org/iuu-fishing/international-framework/regional-mechanisms/en/">Regional Fisheries Management Organizations (RFMOs)</a> are the main international enforcers against IUU fishing since individual nations cannot police offenders alone. They oversee blacklisting vessels they deem to have participated in IUU fishing practices. This project investigates whether, and when, each vessel was last tracked following their blacklisting.</p>
 </section>
 
 <section id="data">
@@ -68,7 +68,7 @@
         <li>CCAMLR: Commission for the Conservation of Antarctic Marine Living Resources</li>
         <li>IATTC: Inter-American Tropical Tuna Commission</li>
         <li>ICCAT: International Commission for the Conservation of Atlantic Tunas</li>
-        <li>IOTC: International Ocean Tuna Commission</li>
+        <li>IOTC: Indian Ocean Tuna Commission</li>
         <li>NEAFC: North East Atlantic Fisheries Commission</li>
         <li>NPFC: North Pacific Fisheries Commission</li>
         <li>GFCM: General Fisheries Commission for the Mediterranean</li>
@@ -172,13 +172,13 @@
 
 <section id="tools">
     <h2>Tools</h2>
-    <p>I executed the listed tools in Colab using Python. Following the <a href="https://globalfishingwatch.github.io/gfw-api-python-client/?_gl=1*fgbapi*_gcl_au*MTczMjcxNzk0MS4xNzk1NjkwODkz*_ga*MTg3NTU3NDcwMC4xNzk1NjkwODkz*_ga_5W83X3EYGW*czE3OTg1ODAwODIkbzUkZzEkdDE3OTg1ODAzMjckajYwJGwwJGg2MTI5MTMwMjE.*_ga_M5J2ZHDZMV*czE3OTg1ODAwODIkbzQkZzEkdDE3OTg1ODAzMjckajYwJGwwJGg3MjQ0ODA1MzY.">GFW Python guide</a>, I used the GFW API for flags and data tracking. Pandas cleaned and matched the TMT and GFW lists. Scikit-learn built the decision tree, and Altair generated the charts. Claude (Opus 5.6) assisted with debugging, cleaning data, design, and unfamiliar code for charts along with feedback on charts and coherence of the project.</p>
+    <p>I executed the listed tools in Colab using Python. Following the <a href="https://globalfishingwatch.github.io/gfw-api-python-client/?_gl=1*fgbapi*_gcl_au*MTczMjcxNzk0MS4xNzk1NjkwODkz*_ga*MTg3NTU3NDcwMC4xNzk1NjkwODkz*_ga_5W83X3EYGW*czE3OTg1ODAwODIkbzUkZzEkdDE3OTg1ODAzMjckajYwJGwwJGg2MTI5MTMwMjE.*_ga_M5J2ZHDZMV*czE3OTg1ODAwODIkbzQkZzEkdDE3OTg1ODAzMjckajYwJGwwJGg3MjQ0ODA1MzY.">GFW Python guide</a>, I used the GFW API for flags and data tracking. Pandas cleaned and matched the TMT and GFW lists. Scikit-learn built the decision tree, and Altair generated the charts. Claude (Opus 5.6) assisted with debugging,data retrieval and cleaning, and unfamiliar GFW Python code.</p>
     <p>The biggest challenge was matching because vessel names and flags change. My solution was to use IMO numbers since they are more consistent, but then only 168 out of 371 vessels had one. Instead of having a larger sample, I searched only 168 matches because I would rather have more reliable data. This work can be repeated using my <a href="https://drive.google.com/drive/folders/1MJS7G8d59VsgsOQ_QMbBDsf-qfqLdQLx?usp=sharing">Colab Notebook</a> and <a href="https://github.com/baileymjshu/baileymjshu.github.io/tree/main/iuu-project">data files</a>.</p>
 </section>
 
 <section id="conclusions">
     <h2>Conclusions</h2>
-    <p>The data and charts suggest that vessels with unknown flags are more likely to disappear from tracking altogether. When unknown-flag vessels remain untracked, preventing IUU fishing becomes more difficult. A limitation of this project was that only 75 out of 371 vessels could be analyzed, and a vessel's disappearance from tracking does not necessarily indicate decommissioning or a shift to legal fishing. The visuals point toward further research on the recurrence of blacklisted vessels under a new name or flag and potential measures to enhance tracking for blacklisted vessels with unknown flags.</p>
+    <p>The data and charts suggest that vessels with unknown flags are more likely to disappear from tracking altogether. When unknown-flag vessels remain untracked, preventing IUU fishing becomes more difficult. A limitation of this project was that only 75 out of 371 vessels could be analyzed, and a vessel's disappearance from tracking does not necessarily indicate decommissioning or a shift to legal fishing. The TMT list only shows the vessel’s current flag, so a vessel may be unknown because it vanished.  The visuals point toward further research on the recurrence of blacklisted vessels under a new name or flag and potential measures to enhance tracking for blacklisted vessels with unknown flags.</p>
 </section>
 
 </main>
